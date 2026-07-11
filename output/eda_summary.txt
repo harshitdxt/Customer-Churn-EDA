@@ -1,0 +1,13 @@
+Exploratory Data Analysis (EDA) Summary
+==================================================
+
+1. France has the largest customer base, followed by Germany and Spain.
+2. Male customers are slightly more than female customers.
+3. Most customers are between 30 and 45 years old.
+4. Most customers have a credit score between 600 and 700.
+5. A large number of customers have zero account balance, while the remaining balances are mostly between 80,000 and 150,000.
+6. Germany shows a higher number of churned customers compared to the other countries.
+7. Female customers appear to churn more frequently than male customers.
+8. Active members are less likely to churn than inactive members.
+9. Customers with one product show higher churn compared to customers with two products.
+10. Age has the strongest positive correlation with churn among the numerical features, although the relationship is moderate.
